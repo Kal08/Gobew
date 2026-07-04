@@ -1,0 +1,6 @@
+{
+  "name": "የዩቲዩብ ቪዲዮ ስክሪፕት ጄነሬተር",
+  "description": "ለፊልም ማጠቃለያ፣ ለአስፈሪ ታሪኮች፣ ለምርት ማስተዋወቂያ እና ለታሪክ ቪዲዮዎች የአማርኛ የዩቲዩብ ቪዲዮ ስክሪፕት፣ የማውጫ ምስል ሃሳቦች፣ ማራኪ ርዕሶች እና ማብራሪያዎች መፍጠሪያ።",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

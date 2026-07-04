@@ -1,0 +1,18 @@
+{
+  "short_name": "የዩቲዩብ ስክሪፕት",
+  "name": "የዩቲዩብ ቪዲዮ ስክሪፕት ጄነሬተር",
+  "description": "የፊልም ማጠቃለያ፣ አስፈሪ ታሪኮች፣ የታሪክ ቪዲዮዎች እና የምርት ማስተዋወቂያ የአማርኛ ስክሪፕት መፍጠሪያ",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0d0d12",
+  "theme_color": "#eab308",
+  "display": "standalone",
+  "orientation": "portrait"
+}

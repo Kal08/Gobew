@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="am">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>የዩቲዩብ ቪዲዮ ስክሪፕት ጄነሬተር - YouTube Script Generator</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#eab308" />
+    <link rel="apple-touch-icon" href="/logo.jpg" />
+  </head>
+  <body class="bg-[#0a0a0f] text-gray-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(reg => console.log('Service Worker registered successfully:', reg.scope))
+            .catch(err => console.error('Service Worker registration failed:', err));
+        });
+      }
+    </script>
+  </body>
+</html>
+
